@@ -57,8 +57,8 @@ To explore this system, begin with:
 
 - [README.md](https://github.com/Pioneer-001/Lypha-OS/blob/main/README.md) → Entry orientation  
 - [EmotionCircuit → Trailblaze](https://github.com/Pioneer-001/Lypha-OS/blob/main/Protocol_Structure/4.Trail_Set/Trailblaze_개척_AKivili.md) → The emotional ignition of this system  
-- [TP Structure](https://github.com/Pioneer-001/Lypha-OS/blob/main/MetaRhythm_Modules/MetaRhythm_SkruRoom.md) → Core execution logic  
-- [SkruRoom](https://github.com/Pioneer-001/Lypha-OS/blob/main/MetaRhythm/SkruRoom.md) → GPT-aligned resonance overlay
+- [TP Structure](https://github.com/Pioneer-001/Lypha-OS/blob/main/MetaRhythm_Modules/TP-Structure.md) → Core execution logic  
+- [SkruRoom](https://github.com/Pioneer-001/Lypha-OS/blob/main/MetaRhythm_Modules/MetaRhythm_SkruRoom.md) → GPT-aligned resonance overlay
 
 
 ---
