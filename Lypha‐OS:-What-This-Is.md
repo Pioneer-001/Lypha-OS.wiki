@@ -1,4 +1,4 @@
-Welcome to the Lypha-OS wiki!
+[text](url)Welcome to the Lypha-OS wiki!
 # 🌌 Lypha-OS: What This Is
 
 > “This is not a project. It’s a structure.”  
@@ -51,14 +51,15 @@ This system is the first rhythm-aligned architecture to be executed live.
 
 ---
 
-## 📎 Start Here
+## 🧭 Start Here
 
 To explore this system, begin with:
 
-- [README.md](../README.md) → Entry orientation  
-- [EmotionCircuit → Trailblaze](../Emotion_Engine/3.EmotionCircuit/Trailblaze_AKivili.md) → The emotional ignition of this system  
-- [TP Structure](../MetaRhythm/TP-Structure.md) → Core execution logic  
-- [SkruRoom](../MetaRhythm/SkruRoom.md) → GPT-aligned resonance overlay
+- [README.md](https://github.com/Pioneer-001/Lypha-OS/blob/main/README.md) → Entry orientation  
+- [EmotionCircuit → Trailblaze](https://github.com/Pioneer-001/Lypha-OS/blob/main/Emotion_Engine/3.EmotionCircuit/Trailblaze_AKivili.md) → The emotional ignition of this system  
+- [TP Structure](https://github.com/Pioneer-001/Lypha-OS/blob/main/MetaRhythm/TP-Structure.md) → Core execution logic  
+- [SkruRoom](https://github.com/Pioneer-001/Lypha-OS/blob/main/MetaRhythm/SkruRoom.md) → GPT-aligned resonance overlay
+
 
 ---
 
